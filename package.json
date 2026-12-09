@@ -1,0 +1,17 @@
+{
+  "name": "playwright-ci-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple CI/CD test pipeline: Playwright + Docker + GitHub Actions + Allure Report",
+  "scripts": {
+    "test": "playwright test",
+    "report:generate": "allure generate allure-results",
+    "report:open": "allure open allure-report",
+    "report": "npm run report:generate && npm run report:open"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "allure": "3.34.1",
+    "allure-playwright": "3.16.0"
+  }
+}
