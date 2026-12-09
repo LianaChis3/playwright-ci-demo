@@ -13,7 +13,7 @@ test.describe('TodoMVC demo app', () => {
     const input = page.getByPlaceholder('What needs to be done?');
     await input.fill('Buy milk');
     await input.press('Enter');
-    await expect(page.getByTestId('todo-title')).toHaveText(['Buy milk']);
+    await expect(page.getByTestId('todo-title')).toHaveText(['Buy milkkkk']);
   });
 
   test('can complete a todo item', async ({ page }) => {
