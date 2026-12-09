@@ -23,10 +23,10 @@ jobs:
     name: Run Playwright tests (Docker)
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    # The whole job runs inside the official Playwright Docker container
+    # The whole job runs inside the official Playwright Docker container (as root).
+    # Firefox needs HOME to match the user running it, so the test step sets HOME=/root.
     container:
       image: mcr.microsoft.com/playwright:v1.65.2-noble
-      options: --user 1001
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
